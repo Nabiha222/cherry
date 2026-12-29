@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Thank You, Cherry 🍒</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    font-family: 'Poppins', sans-serif;
+    background:
+        radial-gradient(circle at 15% 15%, #343052 0%, transparent 35%),
+        radial-gradient(circle at 85% 85%, #402338 0%, transparent 35%),
+        #10101e;
+    color: white;
+    overflow-x: hidden;
+}
+
+.stars {
+    position: fixed;
+    color: #ffffff40;
+    font-size: 17px;
+    pointer-events: none;
+}
+
+.star1 { top: 12%; left: 12%; }
+.star2 { top: 22%; right: 15%; }
+.star3 { bottom: 15%; left: 18%; }
+.star4 { bottom: 25%; right: 12%; }
+
+.container {
+    width: 100%;
+    max-width: 460px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.heart {
+    font-size: 42px;
+    color: #ff829e;
+    margin-bottom: 15px;
+    animation: heartbeat 1.8s infinite;
+}
+
+h1 {
+    font-size: 29px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #aaa6bd;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.open-btn {
+    padding: 14px 27px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg, #ff91aa, #e86b91);
+    color: #211421;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s ease;
+    box-shadow: 0 5px 25px #ff789933;
+}
+
+.open-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px #ff789955;
+}
+
+.card {
+    display: none;
+    width: 100%;
+    padding: 30px 26px;
+    margin-top: 25px;
+    border: 1px solid #ffffff20;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.065);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 15px 45px #00000040;
+    text-align: left;
+}
+
+.card.show {
+    display: block;
+    animation: appear .8s ease forwards;
+}
+
+.card-top {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.emoji {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.card h2 {
+    color: #ff91aa;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.small-text {
+    color: #89869e;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
+.card p {
+    color: #dedbe9;
+    font-size: 13px;
+    font-weight: 300;
+    line-height: 2;
+    margin-bottom: 18px;
+}
+
+.divider {
+    width: 55px;
+    height: 2px;
+    background: #ff829e;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+.signature {
+    text-align: right;
+    color: #ff9bb1;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-top: 22px;
+}
+
+.footer {
+    margin-top: 25px;
+    color: #77738c;
+    font-size: 11px;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px) scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .card {
+        padding: 25px 20px;
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+}
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* General safety */
+html {
+    width: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+    body {
+        padding: 35px 20px;
+    }
+
+    .container {
+        max-width: 500px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .card {
+        padding: 28px 24px;
+    }
+
+    .card p {
+        font-size: 13px;
+        line-height: 1.9;
+    }
+}
+
+/* Mobile devices */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 25px 16px;
+        align-items: flex-start;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        margin: auto 0;
+    }
+
+    .heart {
+        font-size: 36px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .subtitle {
+        font-size: 12px;
+        margin-bottom: 24px;
+    }
+
+    .open-btn {
+        padding: 13px 23px;
+        font-size: 12px;
+    }
+
+    .card {
+        width: 100%;
+        padding: 24px 19px;
+        margin-top: 22px;
+        border-radius: 20px;
+    }
+
+    .card h2 {
+        font-size: 19px;
+    }
+
+    .card p {
+        font-size: 12px;
+        line-height: 1.9;
+        margin-bottom: 15px;
+        overflow-wrap: break-word;
+    }
+
+    .signature {
+        font-size: 12px;
+    }
+
+    .footer {
+        font-size: 10px;
+    }
+}
+
+/* Small mobile devices */
+@media screen and (max-width: 360px) {
+    body {
+        padding: 22px 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .card {
+        padding: 21px 15px;
+    }
+
+    .card p {
+        font-size: 11px;
+        line-height: 1.85;
+    }
+
+    .card h2 {
+        font-size: 17px;
+    }
+
+    .open-btn {
+        font-size: 11px;
+        padding: 12px 19px;
+    }
+}
+
+/* Landscape mobile */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    body {
+        align-items: flex-start;
+    }
+
+    .container {
+        margin: 20px auto;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="stars star1">✦</div>
+<div class="stars star2">✧</div>
+<div class="stars star3">✦</div>
+<div class="stars star4">✧</div>
+
+<div class="container">
+
+    <div class="heart">♡</div>
+
+    <h1>Hey, Cherry!</h1>
+
+    <p class="subtitle">
+        Tomar jonno choto ekta message ache.
+    </p>
+
+    <button class="open-btn" id="openBtn" onclick="openCard()">
+        Open Your Little Surprise ♡
+    </button>
+
+    <div class="card" id="messageCard">
+
+        <div class="card-top">
+            <div class="emoji">🍒</div>
+            <h2>Thank You, Cherry!</h2>
+            <div class="small-text">
+                A little gift from me ♡
+            </div>
+        </div>
+
+        <p>
+            Thank you, Cherry, eto din amar sathe thakar jonno.
+            Maybe tomake bolechilam, 2027 porjonto jodi
+            amader contact thake, tahole bujhbo tumi amar
+            ekjon real friend. And well, ajke tumi seta
+            prove kore dile.
+        </p>
+
+        <p>
+            Mone ache, oi August mashe Indian server-e
+            amader prothom dekha hoyechilo? Dekhte dekhte
+            koto kichu periye aj amra ekhane. Honestly,
+            kokhono bhabini online-e porichoy howa ekjon
+            manush eto din contact thakbe. Kaor sathe
+            amr eto din contact chilo na.
+        </p>
+
+        <p>
+            Thank you so much, Cherry, amar ekjon bhalo
+            friend hoye thakar jonno. I genuinely appreciate
+            your presence and all the little moments
+            we've shared. Tomar jonno always dua kori.
+            May Allah bless you with happiness and success.
+        </p>
+
+        <p>
+            Stay the same, Cherry. And thank you once
+            again for being a real friend. ❤️
+        </p>
+
+        <div class="divider"></div>
+
+        <div class="signature">
+            With love and respect,<br>
+            Your little sister ♡
+        </div>
+
+    </div>
+
+    <div class="footer">
+        Made with appreciation & a little bit of love ♡
+    </div>
+
+</div>
+
+<script>
+function openCard() {
+    const card = document.getElementById("messageCard");
+    const button = document.getElementById("openBtn");
+
+    card.classList.add("show");
+    button.style.display = "none";
+
+    setTimeout(() => {
+        card.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+    }, 100);
+}
+</script>
+
+</body>
+</html>
+
